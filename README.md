@@ -156,7 +156,8 @@ for family_name in [
 
 ## Similar Fonts
 
-- [Proto Mono](https://atktype.gumroad.com/l/protomono) Designed by Radinal Riki
-- [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) Designed by Cadson Demak
-- [Vectrex](https://lineto.com/typefaces/vectrex) Designed by Cornel Windlin and Gilles Gavillet, released by Lineto in 1999, without lowercase letters
+- [Proto Mono](https://www.myfonts.com/collections/proto-mono-font-atk-studio) Designed by ATK Studio / Radinal Riki
+- [Chakra Petch](https://fontsource.org/fonts/chakra-petch) Designed by Cadson Demak
+- [Vectrex](https://legacy.lineto.com/The+Fonts/Font+Categories/Graphic+Fonts/Vectrex/) Designed by Cornel Windlin and Gilles Gavillet, released by Lineto in 1999, without lowercase letters
 - [OCR-X](https://maxitype.com/typeface/ocr-x/) Designed by Maxitype and Eurostandard
+- [Gear](https://www.mckltype.com/typefaces/gear) Designed by MCKL Studio

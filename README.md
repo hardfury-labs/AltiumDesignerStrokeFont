@@ -6,7 +6,23 @@ Glyphs sketch
 
 ![Glyphs sketch](snapshots/glyphs-sketch.png)
 
+## Font Families
+
+All three Altium Designer stroke fonts are available:
+
+| Altium font | Font family | Source |
+| ----------- | ----------- | ------ |
+| Default | Altium Designer Stroke | `AltiumDesignerStroke.glyphs` |
+| Serif | Altium Designer Stroke Serif | `AltiumDesignerStrokeSerif.glyphs` |
+| Sans Serif | Altium Designer Stroke Sans Serif | `AltiumDesignerStrokeSansSerif.glyphs` |
+
+![Altium Designer Stroke Serif](snapshots/altium-designer-stroke-serif.png)
+
+![Altium Designer Stroke Sans Serif](snapshots/altium-designer-stroke-sans-serif.png)
+
 ## Font Variants
+
+Each family comes in:
 
 - Light 300
 - Regular 400
@@ -153,6 +169,22 @@ for family_name in [
             target_layer.LSB = margin
             target_layer.RSB = margin
 ```
+
+## Serif and Sans Serif
+
+The Serif and Sans Serif families follow the same recipe as the Default font:
+same charset, Smart PDF export, Stroke master, stroke widths, side bearings
+and space width. The `.glyphs` sources have the same masters as the Default
+font, so they can be edited and exported in Glyphs the same way.
+
+Instead of converting the PDF to SVG and placing the strokes by hand, the line
+segments were read straight from the Smart PDF and snapped to Altium's font
+grid. Both fonts use a grid where cap height is 21 units, x-height 14 and
+descender 7, so one grid unit is 200/7 font units: exactly the Default font's
+cap height 600, x-height 400 and descender -200.
+
+Altium's Serif font has no `}` or `~` (it draws a dot instead). In this
+family `}` is the mirrored `{` and `~` is the Sans Serif `~`.
 
 ## Similar Fonts
 

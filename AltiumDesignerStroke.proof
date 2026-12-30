@@ -15,6 +15,17 @@
         "familyName" : "Altium Designer Stroke",
         "fontProjectStyle" : {
           "active" : true,
+          "id" : "02D022C0-82A3-4CBB-BD0B-FE7E003D3E68",
+          "project" : "~/work/HardFury/AltiumDesignerFont/AltiumDesignerStroke.glyphs",
+          "styleName" : "Black 1000",
+          "type" : "staticInstance"
+        }
+      },
+      {
+        "active" : true,
+        "familyName" : "Altium Designer Stroke",
+        "fontProjectStyle" : {
+          "active" : true,
           "id" : "2764114D-91A4-4C5A-8A1D-359631D4FFA9",
           "project" : "~/work/HardFury/AltiumDesignerFont/AltiumDesignerStroke.glyphs",
           "styleName" : "Bold 700",

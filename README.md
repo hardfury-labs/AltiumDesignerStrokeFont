@@ -12,6 +12,9 @@ Glyphs sketch
 - Regular 400
 - Medium 500
 - Bold 700
+- Black 1000
+
+Use Black 1000 for PCB silkscreen: its stroke is 1/6 of the cap height, so capitals 1.05 mm tall reach the common 0.15 mm minimum line width.
 
 ## Using Fonts in LCEDA
 
@@ -113,6 +116,7 @@ for family_name in [
     # "Regular 400",
     # "Medium 500",
     # "Bold 700",
+    # "Black 1000",
 ]:
     # config
     stroke_width = int(re.findall(r"\d+", family_name)[0]) / 10
